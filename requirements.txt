@@ -1,0 +1,8 @@
+demucs
+faster-whisper
+python-dotenv
+requests
+soundfile
+# optional noise suppression backends (install at least one)
+# deepfilternet       # DeepFilterNet backend (~50MB)
+resemble-enhance    # Resemble Enhance backend (~1GB)

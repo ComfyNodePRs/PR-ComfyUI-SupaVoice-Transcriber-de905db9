@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-supavoice-transcriber"
+version = "0.1.0"
+description = "ComfyUI nodes for local Whisper and Gemini/OpenRouter audio transcription for voice cloning labels."
+requires-python = ">=3.10"
+dependencies = [
+  "demucs",
+  "faster-whisper",
+  "python-dotenv",
+  "requests",
+  "soundfile",
+]
+
+[tool.ruff]
+line-length = 120
